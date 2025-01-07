@@ -1,3 +1,7 @@
+## Issue workflow
+
+We use GitHub issue as a way to manage our work organisation. So any task or request has to be explained and detailed in an issue. Issues should be assigned to someone and have their tag updated. We create a branch for every issue so that we can easily track the progress and the resolution of each one. So as all the work needed is specified in issues, you should always work on one of them. If it's not the case you are probably doing something that is not a priority or needed. 
+
 ## Commit
 
 The project will use conventional commit message formatting. To do it, we will use Gitmojit extension to add distinctive emojis in our commits to clarify the changes made and their significance.
