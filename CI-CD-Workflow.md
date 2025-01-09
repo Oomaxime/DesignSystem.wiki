@@ -4,4 +4,4 @@ We use GitHub action as CI/CD tools. We have two workflows:
 
 - The first one, push the changement of the storybook on our chromatic app. In this place the design team can check and validate that all new integrations or changes are done correctly. This is done on any new git push.
 
-- The second workflow builds and deploys any updates made on branch main to the [GitHub page](https://oomaxime.github.io/DesignSystem/). This workflow is triggered when a new push is done on the main branch. 
+- For deployment we use Vercel as our host service provider, every modification on the main branch is pushed automatically to our Vercel server. 
